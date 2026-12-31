@@ -20,5 +20,4 @@ http://localhost:3000 에서 확인합니다. 운영 빌드는 npm run build 후
 GitHub 없이 배포하려면 프로젝트 폴더에서 npx vercel을 실행해 미리보기를 확인하고 npx vercel --prod로 게시합니다.
 
 ## 콘텐츠 수정
-app/jobs.js에 부업별 설명과 연습 단계를 관리합니다. 기존 찜 순서를 유지하기 위해 신규 항목은 끝에 추가합니다.
-관심 분야는 app/page.jsx의 topics에서 부업 순서에 맞춰 지정합니다. 연습 완료 상태는 브라우저의 njob-progress 키에 부업과 단계 순서로 저장합니다.
+기존 6개 항목은 app/jobs.js에 있습니다. 새 항목은 app/guides.js의 extraJobs와 guides 끝에 각각 추가하세요. guides는 전체 목록과 같은 순서로 분야, 준비물, 결과물, 의뢰 방법을 담습니다. 찜과 단계별 진행 기록을 유지하려면 순서를 보존하세요.

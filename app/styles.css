@@ -42,3 +42,18 @@ nav input{margin-left:auto;border:1px solid #dce5df;padding:11px 16px;border-rad
 .tasks input{flex:none;width:19px;height:19px;accent-color:#007955}
 .tasks input:checked+span{color:#547165;text-decoration:line-through}
 @media(max-width:800px){nav input{width:100%;font-size:16px}nav button{font-size:13px;padding:7px 10px}nav{gap:5px}}
+.plan{margin:20px 0;padding:16px 22px;border:1px solid #cfe6d9;border-radius:16px;background:#f7fcf8}
+.plan summary{cursor:pointer;color:#006548;font-weight:700}
+.plan ol{padding-left:22px}
+.plan li{margin:12px 0}
+.plan li b{display:block}
+.plan p{margin-bottom:4px}
+article>small{display:block;margin-top:12px}
+article h3{margin-top:0}
+dialog{width:min(510px,94%);max-width:94%;max-height:90dvh;overflow:auto}
+dialog .prep{margin:12px 0}
+.brief{padding:16px;background:#eff9f3;border-radius:14px;margin-bottom:16px}
+.brief p{margin:3px 0 12px}
+.brief p:last-child{margin:0}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:480px){dialog{padding:16px}dialog select{padding:10px 8px}article>div:last-child button{font-size:18px}}
