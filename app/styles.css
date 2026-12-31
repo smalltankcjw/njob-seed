@@ -10,7 +10,7 @@ h1{font-size:clamp(32px,3.7vw,46px);line-height:1.24;letter-spacing:-2px;margin:
 b,small{color:#007953}
 p{color:#536860;margin:14px 0 22px}
 .solid{background:#007955;color:white;border:none;padding:13px 22px}
-section img{position:absolute;right:3%;width:41%;height:95%;top:3%}
+section img{object-fit:contain;position:absolute;right:3%;width:41%;height:95%;top:3%}
 aside{margin:28px 0 18px;flex-wrap:wrap;gap:10px}
 h2{margin:0;font-size:24px}
 main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:18px}
@@ -25,7 +25,7 @@ small{font-weight:bold}
 dialog{max-width:min(440px,92%);color:inherit}
 dialog::backdrop{background:#122c2566}
 footer{padding:36px 0;color:#62746d;font-size:14px}
-@media(max-width:760px){section img{position:relative;width:85%;display:block;margin:auto auto -28px}
+@media(max-width:760px){section img{position:static;width:min(100%,380px);height:auto;display:block;margin:14px auto -16px}
 section{padding:28px 7%}
 header{height:70px}
 aside{display:block}

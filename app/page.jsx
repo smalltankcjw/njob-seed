@@ -68,7 +68,7 @@ export default function Home(){
       <h1>자본금 0원,<br/><b>나만의 수익 씨앗을 심다.</b></h1>
       <p>지금 가진 기기와 남는 시간으로 시작해 보세요.</p>
       <button className="solid" onClick={()=>open(null)}>내게 맞는 부업 추천받기　→</button>
-      <img src="/seed.svg" alt=""/>
+      <img src="/njob-hero.webp" width="1080" height="720" fetchPriority="high" alt="노트북으로 글쓰기와 사진·영상 편집 부업을 하는 모습"/>
     </section>
     <aside ref={list}><h2>{only?'찜한 부업':'부업 둘러보기'} <small>{visible.length}</small></h2>{filters}</aside>
     <nav aria-label="관심 분야">
